@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  veltra-db:
+    image: postgres:latest
+    container_name: veltra-postgres
+    restart: always
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=#V1t0RD3V$$
+      - POSTGRES_DB=VeltraDb
+    ports:
+      - "5432:5432"
+    volumes:
+      - veltra-db-data:/var/lib/postgresql/data
+
+volumes:
+  veltra-db-data:

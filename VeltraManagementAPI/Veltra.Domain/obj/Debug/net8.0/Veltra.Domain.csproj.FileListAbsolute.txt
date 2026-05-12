@@ -1,0 +1,11 @@
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\bin\Debug\net8.0\Veltra.Domain.deps.json
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\bin\Debug\net8.0\Veltra.Domain.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\bin\Debug\net8.0\Veltra.Domain.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\Veltra.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\Veltra.Domain.AssemblyInfoInputs.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\Veltra.Domain.AssemblyInfo.cs
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\Veltra.Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\Veltra.Domain.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\refint\Veltra.Domain.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\Veltra.Domain.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Domain\obj\Debug\net8.0\ref\Veltra.Domain.dll
