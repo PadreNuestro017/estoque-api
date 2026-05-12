@@ -37,7 +37,7 @@ Instruções
 Clonar o repositório:
 
 Bash
-git clone https://github.com/SEU-USUARIO/VeltraManagementAPI.git
+git clone https://github.com/PadreNuestro017/VeltraManagementAPI.git
 Navegar até o diretório raiz e subir a infraestrutura de banco de dados:
 
 Bash
