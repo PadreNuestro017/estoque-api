@@ -16,7 +16,7 @@ public class ServicoRepository : IServicoRepository
 
     public async Task<IEnumerable<Servico>> GetAllAsync() => await _context.Servicos.ToListAsync();
 
-    public async Task<Servico> GetByIdAsync(int id) => await _context.Servicos.FindAsync(id);
+    public async Task<Servico> GetByIdAsync(int id) => await _context.Servicos.FindAsync(id) ?? throw new KeyNotFoundException($"Servico with id {id} not found");
 
     public async Task AddAsync(Servico servico)
     {
