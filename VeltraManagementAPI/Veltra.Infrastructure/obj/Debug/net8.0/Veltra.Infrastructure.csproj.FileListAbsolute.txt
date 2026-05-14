@@ -1,0 +1,17 @@
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Infrastructure.deps.json
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Infrastructure.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Infrastructure.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Application.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Domain.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Domain.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\bin\Debug\net8.0\Veltra.Application.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.csproj.AssemblyReference.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.AssemblyInfoInputs.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.AssemblyInfo.cs
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.I.7AD6CEC2.Up2Date
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\refint\Veltra.Infrastructure.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\Veltra.Infrastructure.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Infrastructure\obj\Debug\net8.0\ref\Veltra.Infrastructure.dll

@@ -1,0 +1,15 @@
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\bin\Debug\net8.0\Veltra.Application.deps.json
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\bin\Debug\net8.0\Veltra.Application.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\bin\Debug\net8.0\Veltra.Application.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\bin\Debug\net8.0\Veltra.Domain.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\bin\Debug\net8.0\Veltra.Domain.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.csproj.AssemblyReference.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.AssemblyInfoInputs.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.AssemblyInfo.cs
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.csproj.CoreCompileInputs.cache
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.A.B964757C.Up2Date
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\refint\Veltra.Application.dll
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\Veltra.Application.pdb
+C:\Projetos\estoque-api\VeltraManagementAPI\Veltra.Application\obj\Debug\net8.0\ref\Veltra.Application.dll
